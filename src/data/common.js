@@ -108,6 +108,7 @@ export const usefulLinks = [
   { id: 2, title: 'About Us', url: '/aboutus' },
   { id: 3, title: 'Projects', url: '/projects' },
   { id: 4, title: 'Gallery', url: '/gallery' },
+  { id: 6, title: 'Showroom', url: '/showroom/' },
   { id: 5, title: 'Contact Us', url: '/#contact' },
 ];
 
@@ -140,6 +141,12 @@ export const navigationMenu = [
     id: 4,
     title: 'Gallery',
     href: '/gallery',
+    hasDropdown: false
+  },
+  {
+    id: 6,
+    title: 'Showroom',
+    href: '/showroom/',
     hasDropdown: false
   },
   {

@@ -9,6 +9,7 @@ import Link from 'next/link';
  * @param {React.ReactNode} props.title - Content inside the link.
  */
 const NextLink = ({ href, className, title }) => {
+  if (href === '/showroom/') return <a href={href} className={className}>{title}</a>;
   return (
     <Link href={href} className={className}>
       {title}

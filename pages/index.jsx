@@ -8,6 +8,7 @@ import About from 'components/About';
 import WhyChoose from 'components/WhyChoose';
 import FeaturedResidences from 'components/editorial/FeaturedResidences';
 import PortfolioRibbon from 'components/editorial/PortfolioRibbon';
+import MaterialShowroomEntry from 'components/MaterialShowroomEntry';
 import Process from 'components/Process';
 import Badges from 'components/Badges';
 import PromoPopup from 'components/PromoPopup';
@@ -39,6 +40,7 @@ const Home = () => {
 
         <FeaturedResidences />
         <PortfolioRibbon />
+        <MaterialShowroomEntry />
 
         <section
           className="wrapper badges-wrapper"
