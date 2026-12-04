@@ -8,7 +8,7 @@ export default function MaterialShowroomEntry() {
       <a href="/showroom/">Explore the HBB Showroom</a>
       <small>Based on an illustrative material package. Actual costs and savings vary by project.</small>
     </div>
-    <a href="/showroom/" aria-label="Explore materials and finishes"><img src="/showroom/assets/cover-detail.png" alt="Oak cabinet, stone countertop and white baseboard detail" loading="lazy" /></a>
+    <a href="/showroom/" aria-label="Explore materials and finishes"><img src="/showroom/assets/cover-bathroom.png" alt="Walnut cabinetry and dark stone in a contemporary bathroom" loading="lazy" /></a>
     <style jsx>{`
       .material-entry{max-width:1600px;margin:auto;padding:70px 6vw;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center;background:white;color:#242c27;font-family:'Cormorant Garamond',Georgia,serif}
       .eyebrow{font-size:13px;letter-spacing:.13em;color:#72766e;margin:0 0 20px}
